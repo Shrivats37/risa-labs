@@ -1,6 +1,8 @@
 # CampusFest Delhi NCR 2027 — Attendee Growth
 
-**RISA Labs Growth APM assignment · Challenge A (Attendee Growth) · Trishant, IIT (BHU) Varanasi**
+**RISA Labs Growth APM assignment · Challenge A (Attendee Growth)**
+
+Deployed Link: https://risa-growth-center-vercel.vercel.app/
 
 | Deliverable | File / link |
 |---|---|

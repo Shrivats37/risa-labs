@@ -1,0 +1,444 @@
+{
+ "historical": {
+  "spend": 274000,
+  "identified": 3625,
+  "registered": 2800,
+  "confirmed": 2500,
+  "attended": 2050,
+  "walkins": 125,
+  "cpa": 134,
+  "channels": {
+   "C04": {
+    "spend": 31000,
+    "ident": 500,
+    "reg": 450,
+    "conf": 420,
+    "att": 385,
+    "name": "College Partnerships",
+    "ch": "college_partners",
+    "cpl": 62.0,
+    "id2reg": 0.9,
+    "reg2conf": 0.9333,
+    "conf2att": 0.9167,
+    "cpa": 80.5195
+   },
+   "C05": {
+    "spend": 19000,
+    "ident": 410,
+    "reg": 350,
+    "conf": 320,
+    "att": 275,
+    "name": "Student Referrals",
+    "ch": "referrals",
+    "cpl": 46.3415,
+    "id2reg": 0.8537,
+    "reg2conf": 0.9143,
+    "conf2att": 0.8594,
+    "cpa": 69.0909
+   },
+   "C06": {
+    "spend": 14000,
+    "ident": 290,
+    "reg": 250,
+    "conf": 225,
+    "att": 195,
+    "name": "Organic Search",
+    "ch": "organic",
+    "cpl": 48.2759,
+    "id2reg": 0.8621,
+    "reg2conf": 0.9,
+    "conf2att": 0.8667,
+    "cpa": 71.7949
+   },
+   "C07": {
+    "spend": 16000,
+    "ident": 250,
+    "reg": 200,
+    "conf": 185,
+    "att": 165,
+    "name": "Community Groups",
+    "ch": "community",
+    "cpl": 64.0,
+    "id2reg": 0.8,
+    "reg2conf": 0.925,
+    "conf2att": 0.8919,
+    "cpa": 96.9697
+   },
+   "C01": {
+    "spend": 42000,
+    "ident": 600,
+    "reg": 520,
+    "conf": 480,
+    "att": 390,
+    "name": "Campus Ambassadors",
+    "ch": "ambassadors",
+    "cpl": 70.0,
+    "id2reg": 0.8667,
+    "reg2conf": 0.9231,
+    "conf2att": 0.8125,
+    "cpa": 107.6923
+   },
+   "C02": {
+    "spend": 93000,
+    "ident": 960,
+    "reg": 680,
+    "conf": 580,
+    "att": 340,
+    "name": "Paid Social",
+    "ch": "paid_social",
+    "cpl": 96.875,
+    "id2reg": 0.7083,
+    "reg2conf": 0.8529,
+    "conf2att": 0.5862,
+    "cpa": 273.5294
+   },
+   "C03": {
+    "spend": 59000,
+    "ident": 490,
+    "reg": 350,
+    "conf": 290,
+    "att": 175,
+    "name": "Creator Partners",
+    "ch": "creators",
+    "cpl": 120.4082,
+    "id2reg": 0.7143,
+    "reg2conf": 0.8286,
+    "conf2att": 0.6034,
+    "cpa": 337.1429
+   }
+  }
+ },
+ "capacity": {
+  "daily_visit_cap": 9000,
+  "both_day_rate": 0.354,
+  "unique_ceiling": 13297,
+  "gate_throughput_hr": 2400
+ },
+ "budget": 900000,
+ "base": {
+  "totals": {
+   "spend": 900000,
+   "identified": 10557,
+   "registered": 8800,
+   "confirmed": 8179,
+   "attended": 7671,
+   "walkins": 500,
+   "capacity_capped": false,
+   "attended_final": 7671,
+   "cpa": 117,
+   "id2att": 72.7,
+   "peak_gate_hr": 1454
+  },
+  "channels": [
+   {
+    "campaign_id": "C04",
+    "campaign": "College Partnerships",
+    "channel": "college_partners",
+    "spend": 252000,
+    "spend_mult": 8.13,
+    "cpl": 90,
+    "identified": 2787,
+    "registered": 2592,
+    "confirmed": 2458,
+    "attended": 2262,
+    "id2reg": 93.0,
+    "reg2conf": 94.8,
+    "conf2att": 92.0,
+    "cpa": 111,
+    "capped": false
+   },
+   {
+    "campaign_id": "C01",
+    "campaign": "Campus Ambassadors",
+    "channel": "ambassadors",
+    "spend": 207000,
+    "spend_mult": 4.93,
+    "cpl": 99,
+    "identified": 2082,
+    "registered": 1867,
+    "confirmed": 1751,
+    "attended": 1510,
+    "id2reg": 89.7,
+    "reg2conf": 93.8,
+    "conf2att": 86.2,
+    "cpa": 137,
+    "capped": false
+   },
+   {
+    "campaign_id": "C05",
+    "campaign": "Student Referrals",
+    "channel": "referrals",
+    "spend": 162000,
+    "spend_mult": 8.53,
+    "cpl": 71,
+    "identified": 2277,
+    "registered": 2012,
+    "confirmed": 1870,
+    "attended": 1700,
+    "id2reg": 88.4,
+    "reg2conf": 92.9,
+    "conf2att": 90.9,
+    "cpa": 95,
+    "capped": false
+   },
+   {
+    "campaign_id": "C07",
+    "campaign": "Community Groups",
+    "channel": "community",
+    "spend": 108000,
+    "spend_mult": 6.75,
+    "cpl": 97,
+    "identified": 1109,
+    "registered": 920,
+    "confirmed": 865,
+    "attended": 796,
+    "id2reg": 83.0,
+    "reg2conf": 94.0,
+    "conf2att": 92.0,
+    "cpa": 136,
+    "capped": false
+   },
+   {
+    "campaign_id": "C02",
+    "campaign": "Paid Social",
+    "channel": "paid_social",
+    "spend": 81000,
+    "spend_mult": 0.87,
+    "cpl": 91,
+    "identified": 890,
+    "registered": 657,
+    "confirmed": 570,
+    "attended": 363,
+    "id2reg": 73.8,
+    "reg2conf": 86.8,
+    "conf2att": 63.6,
+    "cpa": 223,
+    "capped": false
+   },
+   {
+    "campaign_id": "C06",
+    "campaign": "Organic Search",
+    "channel": "organic",
+    "spend": 45000,
+    "spend_mult": 3.21,
+    "cpl": 92,
+    "identified": 490,
+    "registered": 438,
+    "confirmed": 400,
+    "attended": 367,
+    "id2reg": 89.2,
+    "reg2conf": 91.5,
+    "conf2att": 91.7,
+    "cpa": 123,
+    "capped": false
+   },
+   {
+    "campaign_id": "C03",
+    "campaign": "Creator Partners",
+    "channel": "creators",
+    "spend": 45000,
+    "spend_mult": 0.76,
+    "cpl": 107,
+    "identified": 422,
+    "registered": 314,
+    "confirmed": 265,
+    "attended": 173,
+    "id2reg": 74.4,
+    "reg2conf": 84.4,
+    "conf2att": 65.3,
+    "cpa": 260,
+    "capped": false
+   }
+  ]
+ },
+ "stretch": {
+  "totals": {
+   "spend": 900000,
+   "identified": 11057,
+   "registered": 9076,
+   "confirmed": 8594,
+   "attended": 8710,
+   "walkins": 1000,
+   "capacity_capped": false,
+   "attended_final": 8710,
+   "cpa": 103,
+   "id2att": 78.8,
+   "peak_gate_hr": 1651
+  },
+  "channels": [
+   {
+    "campaign_id": "C04",
+    "campaign": "College Partnerships",
+    "channel": "college_partners",
+    "spend": 252000,
+    "spend_mult": 8.13,
+    "cpl": 90,
+    "identified": 2787,
+    "registered": 2592,
+    "confirmed": 2489,
+    "attended": 2290,
+    "id2reg": 93.0,
+    "reg2conf": 96.0,
+    "conf2att": 92.0,
+    "cpa": 110,
+    "capped": false
+   },
+   {
+    "campaign_id": "C01",
+    "campaign": "Campus Ambassadors",
+    "channel": "ambassadors",
+    "spend": 207000,
+    "spend_mult": 4.93,
+    "cpl": 99,
+    "identified": 2082,
+    "registered": 1936,
+    "confirmed": 1855,
+    "attended": 1707,
+    "id2reg": 93.0,
+    "reg2conf": 95.8,
+    "conf2att": 92.0,
+    "cpa": 121,
+    "capped": false
+   },
+   {
+    "campaign_id": "C05",
+    "campaign": "Student Referrals",
+    "channel": "referrals",
+    "spend": 162000,
+    "spend_mult": 8.53,
+    "cpl": 71,
+    "identified": 2277,
+    "registered": 2103,
+    "confirmed": 1997,
+    "attended": 1837,
+    "id2reg": 92.4,
+    "reg2conf": 94.9,
+    "conf2att": 92.0,
+    "cpa": 88,
+    "capped": false
+   },
+   {
+    "campaign_id": "C07",
+    "campaign": "Community Groups",
+    "channel": "community",
+    "spend": 108000,
+    "spend_mult": 6.75,
+    "cpl": 97,
+    "identified": 1109,
+    "registered": 965,
+    "confirmed": 926,
+    "attended": 852,
+    "id2reg": 87.0,
+    "reg2conf": 96.0,
+    "conf2att": 92.0,
+    "cpa": 127,
+    "capped": false
+   },
+   {
+    "campaign_id": "C02",
+    "campaign": "Paid Social",
+    "channel": "paid_social",
+    "spend": 81000,
+    "spend_mult": 0.87,
+    "cpl": 91,
+    "identified": 890,
+    "registered": 693,
+    "confirmed": 615,
+    "attended": 428,
+    "id2reg": 77.8,
+    "reg2conf": 88.8,
+    "conf2att": 69.6,
+    "cpa": 189,
+    "capped": false
+   },
+   {
+    "campaign_id": "C06",
+    "campaign": "Organic Search",
+    "channel": "organic",
+    "spend": 45000,
+    "spend_mult": 3.21,
+    "cpl": 92,
+    "identified": 490,
+    "registered": 456,
+    "confirmed": 426,
+    "attended": 392,
+    "id2reg": 93.0,
+    "reg2conf": 93.5,
+    "conf2att": 92.0,
+    "cpa": 115,
+    "capped": false
+   },
+   {
+    "campaign_id": "C03",
+    "campaign": "Creator Partners",
+    "channel": "creators",
+    "spend": 45000,
+    "spend_mult": 0.76,
+    "cpl": 107,
+    "identified": 422,
+    "registered": 331,
+    "confirmed": 286,
+    "attended": 204,
+    "id2reg": 78.4,
+    "reg2conf": 86.4,
+    "conf2att": 71.3,
+    "cpa": 221,
+    "capped": false
+   }
+  ]
+ },
+ "decomposition": [
+  {
+   "step": "2025 actual",
+   "attendees": 2050
+  },
+  {
+   "step": "+ 3.28x budget, 2025 mix",
+   "attendees": 4749
+  },
+  {
+   "step": "+ reallocated channel mix",
+   "attendees": 6980
+  },
+  {
+   "step": "+ leak repair (base case)",
+   "attendees": 7671
+  },
+  {
+   "step": "+ full bets (stretch case)",
+   "attendees": 8710
+  }
+ ],
+ "leak_waterfall_2025": [
+  {
+   "stage": "Landing-page sessions (anonymous)",
+   "n": 24645
+  },
+  {
+   "stage": "Registration form starts",
+   "n": 5548
+  },
+  {
+   "stage": "Completed registrations",
+   "n": 2800
+  },
+  {
+   "stage": "Confirmed",
+   "n": 2500
+  },
+  {
+   "stage": "Verified attendees",
+   "n": 1925
+  }
+ ],
+ "bet_contribution": {
+  "B1": 2290,
+  "B3": 1837,
+  "B4": 1707,
+  "B2": 477,
+  "B5": 499,
+  "other_channels": 1876,
+  "mix_reallocation_overall": 2295,
+  "note": "B1/B3/B4 are channel totals and sum with the other channels to the attributed total. B2 is embedded inside those channel numbers (it raises confirmed->attended everywhere), so it is not added again. B5 is the walk-in line."
+ }
+}
